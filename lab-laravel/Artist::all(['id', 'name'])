@@ -1,0 +1,75 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#6157
+    [34mall[39m: [
+      [34;4mApp\Models\Artist[39;24m {#6574
+        [34mid[39m: [35m1[39m,
+        [34mname[39m: "[32mProf. Wade Sauer III[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6571
+        [34mid[39m: [35m2[39m,
+        [34mname[39m: "[32mOrrin Brown[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6576
+        [34mid[39m: [35m3[39m,
+        [34mname[39m: "[32mEleanore Langworth I[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#1402
+        [34mid[39m: [35m4[39m,
+        [34mname[39m: "[32mMilo Schuster[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6146
+        [34mid[39m: [35m5[39m,
+        [34mname[39m: "[32mKatrina Leannon[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6550
+        [34mid[39m: [35m6[39m,
+        [34mname[39m: "[32mJackie Mertz[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6549
+        [34mid[39m: [35m7[39m,
+        [34mname[39m: "[32mAliza Nitzsche III[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6548
+        [34mid[39m: [35m8[39m,
+        [34mname[39m: "[32mProf. Casey Swaniawski[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6547
+        [34mid[39m: [35m9[39m,
+        [34mname[39m: "[32mJaunita Harber[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+      [34;4mApp\Models\Artist[39;24m {#6546
+        [34mid[39m: [35m10[39m,
+        [34mname[39m: "[32mMr. Kaleigh Welch II[39m",
+        [34mimage_path[39m: [36mnull[39m,
+        [34mcreated_at[39m: "[32m2026-02-16 18:46:45[39m",
+        [34mupdated_at[39m: "[32m2026-02-16 18:46:45[39m",
+      },
+    ],
+  }
+
