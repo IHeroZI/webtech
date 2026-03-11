@@ -1,0 +1,67 @@
+# =====================
+# OS & Editor
+# =====================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =====================
+# Environment & Secrets
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# Laravel (lab-laravel/)
+# =====================
+lab-laravel/vendor/
+lab-laravel/node_modules/
+lab-laravel/public/hot
+lab-laravel/public/build/
+lab-laravel/public/storage
+lab-laravel/storage/*.key
+lab-laravel/storage/app/public/*
+lab-laravel/storage/framework/cache/*
+lab-laravel/storage/framework/sessions/*
+lab-laravel/storage/framework/testing/*
+lab-laravel/storage/framework/views/*
+lab-laravel/storage/logs/*
+!lab-laravel/storage/app/public/.gitkeep
+!lab-laravel/storage/framework/cache/.gitkeep
+!lab-laravel/storage/framework/sessions/.gitkeep
+!lab-laravel/storage/framework/testing/.gitkeep
+!lab-laravel/storage/framework/views/.gitkeep
+!lab-laravel/storage/logs/.gitkeep
+lab-laravel/bootstrap/cache/*.php
+!lab-laravel/bootstrap/cache/.gitkeep
+lab-laravel/*.sqlite
+lab-laravel/*.sqlite-wal
+lab-laravel/*.sqlite-shm
+lab-laravel/_ide_helper.php
+lab-laravel/_ide_helper_models.php
+lab-laravel/.phpstorm.meta.php
+lab-laravel/.phpunit.result.cache
+lab-laravel/.phpunit.cache/
+lab-laravel/coverage/
+
+# =====================
+# SvelteKit Frontend (frontend/)
+# =====================
+frontend/node_modules/
+frontend/.output
+frontend/.vercel
+frontend/.netlify
+frontend/.wrangler
+frontend/.svelte-kit/
+frontend/build/
+frontend/vite.config.js.timestamp-*
+frontend/vite.config.ts.timestamp-*
+
+# =====================
+# Docker
+# =====================
+docker-compose.override.yml

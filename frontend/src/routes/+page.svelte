@@ -1,0 +1,2 @@
+<h1 class="text-3xl border border-2 rounded-full p-6 m-6 text-center">Welcome Hero Svelte</h1>
+<!-- <p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p> -->

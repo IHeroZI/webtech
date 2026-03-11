@@ -1,0 +1,7 @@
+name: music-world            
+
+include:
+    - path: lab-laravel/compose.yaml
+      env_file: lab-laravel/.env
+    - path: frontend/docker-compose.yml
+      env_file: frontend/.env
